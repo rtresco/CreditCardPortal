@@ -243,7 +243,7 @@ function renderRewards(){
         </div>
         ${lower}
         ${multi&&r.until!=="Ongoing"?`<div class="reward-expiry-row">Expires ${r.until}</div>`:""}
-        ${r.note?`<div class="reward-expiry-row reward-expiry-row-ongoing reward-card-note">${r.note}</div>`:""}
+        ${r.note?`<div class="reward-expiry-row reward-card-note">${r.note}</div>`:""}
       </article>`;
   }).join("");
 }
