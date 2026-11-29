@@ -230,7 +230,7 @@ function renderRewards(){
     const lower = multi ? issuerArea : `
       <div class="reward-gradient-area ${cardChipClass(parts[0])}">
         <div class="reward-card-method">${renderCardChips(r.card)}</div>
-        ${`<div class="reward-expiry-row ${r.until==="Ongoing"?"reward-expiry-row-ongoing":""}">${r.until!=="Ongoing"?`Expires ${r.until}`:"&nbsp;"}</div>`}
+        ${r.note?`<div class="reward-expiry-row reward-card-note">${r.note}</div>`:`<div class="reward-expiry-row ${r.until==="Ongoing"?"reward-expiry-row-ongoing":""}">${r.until!=="Ongoing"?`Expires ${r.until}`:"&nbsp;"}</div>`}
       </div>`;
     return `
       <article class="reward-card ${categoryClass} ${multi ? "reward-card-multi" : cardChipClass(parts[0])}" data-search="${[r.category,r.card,r.details,...r.search].join(" ").toLowerCase()}">
@@ -243,7 +243,6 @@ function renderRewards(){
         </div>
         ${lower}
         ${multi&&r.until!=="Ongoing"?`<div class="reward-expiry-row">Expires ${r.until}</div>`:""}
-        ${r.note?`<div class="reward-expiry-row reward-card-note">${r.note}</div>`:""}
       </article>`;
   }).join("");
 }
