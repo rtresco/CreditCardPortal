@@ -192,7 +192,8 @@ const cards = [
  ["","Chase","Freedom Unlimited Visa","3% on drugstores and restaurants.","Restaurants • Drugstores","https://www.chase.com/"],
  ["usb","U.S. Bank","Cash+ Visa Signature","Two 5% quarterly categories. One 2% quarterly “everyday” category.","Select two 5% quarterly categories to activate. • Select one 2% quarterly “everyday” category to activate.","https://www.usbank.com/"],
  ["synchrony","Synchrony Bank","Walmart OnePay Cash Rewards Mastercard","5% on all Walmart purchases in store and online with an active Walmart+ membership.","Rotating, limited-time extra rewards and offers inside the OnePay app.","https://id.synchrony.com/idp/en/standard/login"],
- ["synchrony","Synchrony Bank","Amazon Prime Store Card","5% on all Amazon purchases at Amazon.com & Whole Foods with an active Prime membership; 5% to 15% on select rotating items and categories throughout the year.","6% back for Amazon Day / No-Rush shipping.","https://asc.syf.com/login/"]
+ ["synchrony","Synchrony Bank","Amazon Prime Store Card","5% on all Amazon purchases at Amazon.com & Whole Foods with an active Prime membership; 5% to 15% on select rotating items and categories throughout the year.","6% back for Amazon Day / No-Rush shipping.","https://asc.syf.com/login/"],
+ ["synchrony","Synchrony Bank","Sam's Club Mastercard","5% on all Sam's Club purchases in store and online with an active Sam's Plus membership; 5% at all gas stations that accept Mastercard for the first $6,000 in gas purchases each calendar year; 3% on dining and take out.","Sam's Club • Gas (first $6,000 each calendar year) • Dining & Takeout","https://samsclub.syf.com/"]
 ];
 
 function cardChipClass(name){
