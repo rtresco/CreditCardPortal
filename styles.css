@@ -1421,7 +1421,8 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
 
 /* Amazon and Walmart rewards: reuse the Superstores photo header and Synchrony charcoal finish. */
 #rewards .reward-card.category-amazon-whole-foods .reward-top,
-#rewards .reward-card.category-walmart .reward-top{
+#rewards .reward-card.category-walmart .reward-top,
+#rewards .reward-card.category-sam-s-club .reward-top{
   background-image:url("./images/warehouse-reward-header.jpg")!important;
 }
 .reward-card.chip-synchrony .reward-gradient-area,
