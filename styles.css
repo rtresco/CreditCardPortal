@@ -439,8 +439,9 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
 /* Multi-card reward pills: use the same issuer gradients as Card Benefits. */
 .reward-card-multi .reward-issuer-section .card-name{
   display:inline-block;
-  width:max-content;
+  width:100%;
   max-width:100%;
+  box-sizing:border-box;
   padding:5px 9px;
   border:1px solid rgba(255,255,255,.18);
   border-radius:5px;
@@ -493,8 +494,9 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
 .reward-card-multi .reward-issuer-section .card-name{
   display:inline-flex;
   align-items:center;
-  width:max-content;
+  width:100%;
   max-width:100%;
+  box-sizing:border-box;
   padding:5px 9px;
   border-radius:5px;
   border:1px solid rgba(255,255,255,.32);
