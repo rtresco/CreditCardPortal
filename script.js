@@ -88,8 +88,8 @@ function normalizeMerchantSearch(value){
 
 const bills = [
  [`${iconSvg("i40")} Electricity`,"Utilities","U.S. Bank Cash+ Visa Signature","","Expires March 31, 2027, then Bank of America Visa","https://www.discountpowertx.com/"],
- [`${iconSvg("i53")} Water`,"Utilities","U.S. Bank Cash+ Visa Signature","5% Cash Back","Expires March 31, 2027; then Bank of America Visa, then Bank of America Checking to avoid credit card processing fees.","https://www.houstonwaterbills.houstontx.gov/"],
- [`${iconSvg("i58")} Gas`,"Utilities","Bank of America Checking","","Centerpoint Gas only accepts payments from bank accounts.","https://myaccount.centerpointenergy.com/"],
+ [`${iconSvg("i53")} Water`,"Utilities","U.S. Bank Cash+ Visa Signature","5% Cash Back","Expires March 31, 2027; then Bank of America Visa, then Bank of America Checking to avoid credit card processing fee","https://www.houstonwaterbills.houstontx.gov/"],
+ [`${iconSvg("i58")} Gas`,"Utilities","Bank of America Checking","","Bank account payment only available","https://myaccount.centerpointenergy.com/"],
  [`${iconSvg("i37")} Internet`,"Utilities","Bank of America Checking","","$10 discount with bank account","https://www.att.com/"],
  [`${iconSvg("i23")} Cell Phones`,"Utilities","Bank of America Checking","","$15 discount ($5 per line) with bank account","https://www.verizon.com/"],
  [`${iconSvg("i19")} Auto Loans`,"Home/Auto","Bank of America Checking","","Bank account payment only available","https://www.wellsfargo.com/"],
