@@ -1742,3 +1742,20 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   color:#ffffff!important;
   text-shadow:0 1px 2px rgba(0,0,0,.55)!important;
 }
+
+/* Ensure the Utilities category icon is visible against its dark header label. */
+#rewards .reward-card.category-utilities .reward-category-label .reward-icon,
+#rewards .reward-card.category-utilities .reward-category-label .reward-icon .portal-lucide{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  color:#fff!important;
+  opacity:1!important;
+}
+#rewards .reward-card.category-utilities .reward-category-label .reward-icon svg{
+  display:block!important;
+  width:21px!important;
+  height:21px!important;
+  stroke:#fff!important;
+  visibility:visible!important;
+}
