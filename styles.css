@@ -1698,3 +1698,12 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
 .search-result-merchant .search-result-merchant-name{
   color:#ffc62e!important;
 }
+
+/* Fast Food reward category: keep the leading icon white like the category label. */
+#rewards .reward-card.category-fast-food .reward-icon,
+#rewards .reward-card.category-fast-food .reward-icon .portal-lucide{
+  color:#fff!important;
+}
+#rewards .reward-card.category-fast-food .reward-icon svg{
+  stroke:#fff!important;
+}
