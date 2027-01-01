@@ -9,7 +9,7 @@ function iconSvg(id){
 
 const rewards = [
  {category:"Grocery Stores",icon:`${iconSvg("i68")}`,card:"Discover More & Chase Freedom Flex",cash:"5%",details:"Kroger, HEB, etc. (excludes warehouse and superstores)",until:"Mar 31, 2027",search:["grocery","kroger","heb"]},
- {category:"Restaurants / Dining",icon:`${iconSvg("i49")}`,card:"Capital One / Chase / Chase Freedom Unlimited",cash:"3%",details:"Dine-in, takeout, delivery",until:"Ongoing",search:["restaurant","dining","takeout","delivery"]},
+ {category:"Restaurants",icon:`${iconSvg("i49")}`,card:"Capital One / Chase / Chase Freedom Unlimited",cash:"3%",details:"Dine-in, takeout, delivery",until:"Ongoing",search:["restaurant","dining","takeout","delivery"]},
   {category:"Fast Food",icon:`${iconSvg("i71")}`,card:"U.S. Bank Cash+ Visa Signature",cash:"5%",details:"Fast food purchases",until:"Mar 31, 2027",search:["fast food","quick service","drive thru","drive-through"]},
  {category:"Food Delivery & Takeout",icon:`${iconSvg("i49")}`,card:"Capital One / Chase / Chase Freedom Unlimited",cash:"3%",details:"Food delivery and takeout purchases",until:"Ongoing",search:["food delivery","delivery","takeout","pickup","pick up","doordash","door dash","uber eats","ubereats","grubhub","postmates"]},
  {category:"Drugstores",icon:`${iconSvg("i10")}`,card:"Chase Freedom Flex & Unlimited",cash:"3%",details:"CVS, Walgreens, etc.",until:"Ongoing",search:["drugstore","cvs","walgreens","pharmacy"]},
@@ -37,7 +37,7 @@ const merchantAliases = {
  "Streaming Services": [
   "Charter","Spectrum","DirectTV","DirecTV","AT&T U-verse","Time Warner Cable","Comcast","Xfinity","DISH Network","Disney Plus","Disney+","Netflix","YouTube","YouTube TV","FandangoNOW","Fandango Now","Sling TV","Hulu","Vudu","Amazon Music","Pandora","Spotify","Apple Music","SiriusXM","Sirius XM","Google Play Music","Slacker Radio"
  ],
- "Restaurants / Dining": [
+ "Restaurants": [
   "Arby's","Arbys","Domino's","Dominos","Papa Murphy's","Papa Murphys","Burger King","BK","In-N-Out Burger","In N Out","Qdoba","Qdoba Mexican Grill","Carl's Jr","Carls Jr","Jack in the Box","Sonic Drive-In","Sonic","Chick-fil-A","Chick Fil A","Jimmy John's","Jimmy Johns","Subway","Chipotle","Chipotle Mexican Grill","KFC","Kentucky Fried Chicken","Taco Bell","Culver's","Culvers","McDonald's","McDonalds","Wendy's","Wendys","Dairy Queen","DQ","Panda Express",
   "Applebee's","Applebees","Grubhub","Grub Hub","Red Lobster","BJ's Restaurant","BJs Restaurant","BJ's Brewhouse","IHOP","International House of Pancakes","Red Robin","Bite Squad","Longhorn Steakhouse","LongHorn","Ruby Tuesday","Bob Evans","Old Chicago","Sizzler","Buffalo Wild Wings","BWW","Olive Garden","Skyline Chili","Cheddar's","Cheddars Casual Cafe","Outback Steakhouse","Smashburger","Cracker Barrel","P.F. Chang's","PF Changs","T.G.I. Friday's","TGI Fridays","Perkins","Texas Roadhouse","Delivery.com","DoorDash","Uber Eats","Postmates","Village Inn","Pizza Hut"
  ],
