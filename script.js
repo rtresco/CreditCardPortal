@@ -105,6 +105,7 @@ const bills = [
  [`${iconSvg("i41")} TAMU Apartment Rent`,"School","Bank of America Checking","","","https://woodlandsapts.residentportal.com/auth"],
  [`${iconSvg("i15")} Netflix`,"Streaming","Chase Freedom Flex","5% Cash Back","Expires March 31, 2027.","https://www.netflix.com/"],
  [`${iconSvg("i15")} Paramount+`,"Streaming","Bank of America Checking","","Up to $8 off/month - No expiration.","https://www.paramountplus.com/"],
+ [`${iconSvg("i15")} Peacock`,"Streaming","","","Included with Walmart+ membership","https://www.peacocktv.com/"],
  [`${iconSvg("i15")} YouTube TV`,"Streaming","Chase Freedom Flex","5% Cash Back","Expires March 31, 2027.","https://tv.youtube.com/"],
  [`${iconSvg("i15")} Disney+ / Hulu Bundle`,"Streaming","Chase Freedom Flex","5% Cash Back","Expires March 31, 2027.<br>Promo price $4.99/month expires 11/25/2027, then $12.99/month","https://www.disneyplus.com/"],
  [`${iconSvg("i15")} HBO Max`,"Streaming","Chase Freedom Flex","5% Cash Back","Expires March 31, 2027.<br>Promo price $5.49/month expires 11/30/2027, then $10.99/month","https://play.hbomax.com/"],
@@ -279,7 +280,7 @@ function renderBills(filter="All"){
           </div>
           <div class="payment-gradient-area ${methodClass}">
             <div class="payment-card-reward-row">
-              <strong class="payment-method-chip ${methodClass}">${b[2]}</strong>
+              ${b[2] ? `<strong class="payment-method-chip ${methodClass}">${b[2]}</strong>` : ""}
               ${reward ? `<div class="payment-reward">${reward}</div>` : ""}
             </div>
             ${b[4] ? `<div class="payment-note ${noteIsExpiry ? "note-red" : ""}">${b[4]}</div>` : ""}
