@@ -1092,6 +1092,10 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   background-image:url("./images/fast-food-reward-header.jpg");
   background-position:center 48%;
 }
+#rewards .reward-card.category-home-improvement-stores .reward-top{
+  background-image:url("./images/home-improvement-store-interior.jpg");
+  background-position:center 46%;
+}
 #rewards .reward-card.category-entertainment .reward-top{
   background-image:url("./images/entertainment-reward-header.jpg");
 }
