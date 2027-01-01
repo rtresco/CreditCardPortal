@@ -252,6 +252,7 @@ function renderRewards(){
   }).join("");
 }
 function paymentCardClass(method){
+  if(!method) return "payment-walmart";
   if(method === "Discover" || method === "Discover More") return "payment-discover";
   if(method === "Capital One Savor") return "payment-capital";
   if(method === "Chase Freedom Unlimited") return "payment-unlimited";
