@@ -1760,15 +1760,20 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   visibility:visible!important;
 }
 
-/* Peacock is included with Walmart+; use the Walmart/Synchrony charcoal finish without a card pill. */
+/* Peacock is included with Walmart+; match the full Walmart/Synchrony charcoal card finish without a card pill. */
 #bills .payment-card.payment-walmart{
   border-color:#555!important;
-}
-#bills .payment-card.payment-walmart .payment-gradient-area{
   background:linear-gradient(135deg,#050505 0%,#171717 48%,#3b3b3b 100%)!important;
-  background-image:linear-gradient(135deg,#050505 0%,#171717 48%,#3b3b3b 100%)!important;
   color:#fff!important;
 }
+#bills .payment-card.payment-walmart .payment-card-top,
+#bills .payment-card.payment-walmart .payment-gradient-area{
+  background:transparent!important;
+  background-image:none!important;
+  color:#fff!important;
+}
+#bills .payment-card.payment-walmart .payment-payee,
+#bills .payment-card.payment-walmart .payment-payee a,
 #bills .payment-card.payment-walmart .payment-note{
   color:#fff!important;
 }
