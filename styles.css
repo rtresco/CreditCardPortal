@@ -1730,3 +1730,9 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   color:#ffffff!important;
   text-shadow:0 1px 2px rgba(0,0,0,.55)!important;
 }
+
+/* Capital One Savor uses a dark maroon gradient; keep its cash-back text white. */
+#bills .payment-card.payment-capital .payment-reward{
+  color:#ffffff!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.55)!important;
+}
