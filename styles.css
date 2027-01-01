@@ -1067,8 +1067,9 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
     white-space:nowrap;
   }
 }
-#rewards .reward-card.category-superstores-clubs .reward-top{
-  background-image:url("./images/warehouse-reward-header.jpg");
+#rewards .reward-card.category-target .reward-top{
+  background-image:url("./images/target-store-interior.jpg");
+  background-position:center 48%;
 }
 #rewards .reward-card.category-grocery-stores .reward-top{
   background-image:url("./images/grocery-reward-header.jpg");
