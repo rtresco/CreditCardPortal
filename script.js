@@ -15,7 +15,7 @@ const rewards = [
  {category:"Department Stores",icon:`${iconSvg("i70")}`,card:"Bank of America Unlimited Cash Rewards",cash:"2.625%",details:"Department store purchases",until:"Ongoing",search:["department store","department stores","bloomingdale's","bloomingdales","kohl's","kohls","off 5th","off fifth","bon-ton","bonton","loehmann's","loehmanns","saks fifth avenue","saks","boston store","boston stores","macy's","macys","sears","dillard's","dillards","nordstrom","soma intimates","soma","jcpenney","j.c. penney","jcp","nordstrom rack","von maur"]},
  {category:"Electronics Stores",icon:`${iconSvg("i24")}`,card:"Bank of America Unlimited Cash Rewards",cash:"2.625%",details:"Electronics store purchases",until:"Ongoing",search:["electronics","electronics store","electronics stores","apple store","apple","firststreet","first street","magnolia","best buy","bestbuy","bestbuy.com","fry's electronics","frys electronics","frys.com","fry's","monoprice","newegg.com","newegg","bose","h.h. gregg","hhgregg","h h gregg","o&m electronics","om electronics","electronic express","huppin's","huppins","video only","computer store"]},
  {category:"Home Improvement Stores",icon:`${iconSvg("i25")}`,card:"Discover More",cash:"5%",details:"Home improvement store purchases",until:"Mar 31, 2027",search:["home improvement","hardware","lowe's","lowes","home depot","menards","ace hardware"]},
-  {category:"Superstores / Clubs",icon:`${iconSvg("i8")}`,card:"Bank of America",cash:"2.625%",details:"Walmart, Target, Sam's Club, etc.",until:"Ongoing",search:["walmart","target","sam's","sams","warehouse","superstore"]},
+  {category:"Target",icon:`${iconSvg("i8")}`,card:"Bank of America",cash:"2.625%",details:"Target purchases",until:"Ongoing",search:["target","target.com","target store"]},
  {category:"Sam's Club",icon:`${iconSvg("i8")}`,card:"Sam's Club World Elite Mastercard",cash:"5% / 3%",details:"5% on in-store purchases and 3% on online purchases with an active Sam's Plus membership.",note:"5% in store / 3% online",until:"Ongoing",search:["sam's club","sams club","samsclub","sam club","sam's","sams"]},
  {category:"Amazon / Whole Foods",icon:`${iconSvg("i8")}`,card:"Amazon Prime Store Card",cash:"5%",details:"Amazon.com and Whole Foods purchases with an active Prime membership.",until:"Ongoing",search:["amazon","whole foods","prime store card"]},
  {category:"Walmart",icon:`${iconSvg("i8")}`,card:"Walmart OnePay Cash Rewards",cash:"5%",details:"Walmart in-store and online purchases with an active Walmart+ membership.",until:"Ongoing",search:["walmart","onepay","walmart plus","walmart+"]},
@@ -49,9 +49,9 @@ const merchantAliases = {
  "Utilities": [
   "Ameren","Ameren Corporation","Nicor Gas","Puget Sound Energy","PSE","ComEd","ComEd Payment","NW Natural","Northwest Natural","Republic Services","Duke Energy","Pacific Gas and Electric","PG&E","PGE","Seattle City Light","Kansas City Power and Light","KCP&L","Portland General Electric","Waste Management","WM","Los Angeles Department of Water and Power","LADWP","Portland Water Bureau","Xcel Energy"
  ],
- "Superstores / Clubs": [
-  "Target","Target.com","Target Store","Costco","BJ's Wholesale Club","BJ's","BJ's Wholesale"
- ],
+ "Target": [
+  "Target","Target.com","Target Store"
+ ]
  "Sam's Club": [
   "Sam's Club","Sams Club","Sam's Club.com","Sam's","Sams","Sam Club"
  ],
