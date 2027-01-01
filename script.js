@@ -280,7 +280,7 @@ function renderBills(filter="All"){
           <div class="payment-gradient-area ${methodClass}">
             <div class="payment-card-reward-row">
               <strong class="payment-method-chip ${methodClass}">${b[2]}</strong>
-              ${reward ? `<div class="payment-reward"><span>${iconSvg("i5")}</span>${reward}</div>` : ""}
+              ${reward ? `<div class="payment-reward">${reward}</div>` : ""}
             </div>
             ${b[4] ? `<div class="payment-note ${noteIsExpiry ? "note-red" : ""}">${b[4]}</div>` : ""}
           </div>
