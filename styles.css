@@ -1089,7 +1089,8 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   background-image:url("./images/restaurants-reward-header.jpg");
 }
 #rewards .reward-card.category-fast-food .reward-top{
-  background-image:url("./images/restaurants-reward-header.jpg");
+  background-image:url("./images/fast-food-reward-header.jpg");
+  background-position:center 48%;
 }
 #rewards .reward-card.category-entertainment .reward-top{
   background-image:url("./images/entertainment-reward-header.jpg");
