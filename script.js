@@ -396,9 +396,12 @@ globalSearch.addEventListener("input",()=>{
   });
   searchResults.innerHTML=matches.length?matches.map(r=>{
     const matchedMerchant=merchantMatch(r);
-    const parts=r.card==="Capital One / Chase"?["Capital One Savor","Chase Freedom Flex"]:
-      r.card==="Chase Freedom Flex & Unlimited"?["Chase Freedom Flex","Chase Freedom Unlimited"]:
-      r.card==="Discover"?["Discover More"]:[r.card];
+    const parts = r.card === "Capital One / Chase / Chase Freedom Unlimited" ? ["Capital One Savor","Chase Freedom Flex","Chase Freedom Unlimited"] :
+      r.card === "Capital One Savor & Chase Freedom Unlimited" ? ["Capital One Savor","Chase Freedom Unlimited"] :
+      r.card === "Discover More & Chase Freedom Flex" ? ["Discover More","Chase Freedom Flex"] :
+      r.card === "Chase Freedom Flex & Unlimited" ? ["Chase Freedom Flex","Chase Freedom Unlimited"] :
+      r.card === "Capital One / Chase" ? ["Capital One Savor","Chase Freedom Flex"] :
+      r.card === "Discover" ? ["Discover More"] : [r.card];
     const multi=parts.length>1;
     const categoryClass="category-"+r.category.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
     const lower=multi?parts.map(card=>`<div class="reward-issuer-section ${cardChipClass(card)}"><div class="card-name">${card}</div></div>`).join(""):`<div class="reward-gradient-area ${cardChipClass(parts[0])}"><div class="reward-card-method">${renderCardChips(r.card)}</div>${`<div class="reward-expiry-row ${r.until==="Ongoing"?"reward-expiry-row-ongoing":""}">${r.until!=="Ongoing"?`Expires ${r.until}`:"&nbsp;"}</div>`}</div>`;
