@@ -1713,12 +1713,13 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   stroke:#fff!important;
 }
 
-/* Payments tab: keep cash-back text legible on the light payment-card surface. */
-#payments .payment-gradient-area .payment-reward{
+/* Payments tab (#bills): keep cash-back text legible on the light payment-card surface. */
+#bills .payment-gradient-area .payment-reward{
   color:#243447!important;
   text-shadow:none!important;
 }
-#payments .payment-gradient-area .payment-reward svg{
+#bills .payment-gradient-area .payment-reward svg,
+#bills .payment-gradient-area .payment-reward span{
   color:#243447!important;
   stroke:#243447!important;
 }
