@@ -106,7 +106,7 @@ const bills = [
  [`${iconSvg("i15")} Netflix`,"Streaming","Chase Freedom Flex","5% Cash Back","Expires March 31, 2027.","https://www.netflix.com/"],
  [`${iconSvg("i15")} Paramount+`,"Streaming","Bank of America Checking","","Up to $8 off/month - No expiration.","https://www.paramountplus.com/"],
  [`${iconSvg("i15")} YouTube TV`,"Streaming","Chase Freedom Flex","5% Cash Back","Expires March 31, 2027.","https://tv.youtube.com/"],
- [`${iconSvg("i15")} Disney+ / Hulu Bundle`,"Streaming","Capital One Savor","3% Cash Back","Promo price expires 11/24/2026, then $12.99/month","https://www.disneyplus.com/"],
+ [`${iconSvg("i15")} Disney+ / Hulu Bundle`,"Streaming","Chase Freedom Flex","5% Cash Back","Promo price $4.99/month expires 11/25/2027, then $12.99/month","https://www.disneyplus.com/"],
  [`${iconSvg("i15")} HBO Max`,"Streaming","Capital One Savor","3% Cash Back","Promo price expires 11/24/2027, then $10.99/month","https://play.hbomax.com/"],
  [`${iconSvg("i14")} Spotify`,"Streaming","Capital One Savor","3% Cash Back","","https://www.spotify.com/"],
  [`${iconSvg("i66")} ChatGPT`,"Software","Bank of America Visa","","","https://chatgpt.com/"],
