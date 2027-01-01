@@ -51,7 +51,7 @@ const merchantAliases = {
  ],
  "Target": [
   "Target","Target.com","Target Store"
- ]
+ ],
  "Sam's Club": [
   "Sam's Club","Sams Club","Sam's Club.com","Sam's","Sams","Sam Club"
  ],
