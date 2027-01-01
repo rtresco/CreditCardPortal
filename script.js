@@ -87,7 +87,7 @@ function normalizeMerchantSearch(value){
 }
 
 const bills = [
- [`${iconSvg("i40")} Electricity`,"Utilities","Discover More","5% Cash Back","Expires December 31, 2026, then Bank of America Visa","https://www.discountpowertx.com/"],
+ [`${iconSvg("i40")} Electricity`,"Utilities","U.S. Bank Cash+ Visa Signature","","Expires March 31, 2027, then Bank of America Visa","https://www.discountpowertx.com/"],
  [`${iconSvg("i53")} Water`,"Utilities","Discover More","5% Cash Back","Expires December 31, 2026, then Bank of America Checking to avoid credit card processing fees","https://www.houstonwaterbills.houstontx.gov/"],
  [`${iconSvg("i58")} Gas`,"Utilities","Bank of America Checking","","Avoids credit card processing fees.","https://myaccount.centerpointenergy.com/"],
  [`${iconSvg("i37")} Internet`,"Utilities","Bank of America Checking","","$10 discount with bank account","https://www.att.com/"],
