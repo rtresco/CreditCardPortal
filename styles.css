@@ -1766,10 +1766,13 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   background:linear-gradient(135deg,#050505 0%,#171717 48%,#3b3b3b 100%)!important;
   color:#fff!important;
 }
-#bills .payment-card.payment-walmart .payment-card-top,
+#bills .payment-card.payment-walmart .payment-card-top{
+  background-color:transparent!important;
+  color:#fff!important;
+}
 #bills .payment-card.payment-walmart .payment-gradient-area{
-  background:transparent!important;
-  background-image:none!important;
+  background:linear-gradient(135deg,#050505 0%,#171717 48%,#3b3b3b 100%)!important;
+  background-image:linear-gradient(135deg,#050505 0%,#171717 48%,#3b3b3b 100%)!important;
   color:#fff!important;
 }
 #bills .payment-card.payment-walmart .payment-payee,
