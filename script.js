@@ -8,21 +8,23 @@ function iconSvg(id){
 
 
 const rewards = [
- {category:"Grocery Stores",icon:`${iconSvg("i68")}`,card:"Chase Freedom Flex",cash:"5%",details:"Kroger, HEB, etc. (excludes warehouse and superstores)",until:"Dec 31, 2026",search:["grocery","kroger","heb"]},
- {category:"Restaurants / Dining",icon:`${iconSvg("i49")}`,card:"Chase Freedom Flex",cash:"7%",details:"Dine-in, takeout, delivery",until:"Dec 31, 2026",search:["restaurant","dining","takeout","delivery"]},
+ {category:"Grocery Stores",icon:`${iconSvg("i68")}`,card:"Discover More & Chase Freedom Flex",cash:"5%",details:"Kroger, HEB, etc. (excludes warehouse and superstores)",until:"Mar 31, 2027",search:["grocery","kroger","heb"]},
+ {category:"Restaurants / Dining",icon:`${iconSvg("i49")}`,card:"Capital One Savor & Chase Freedom Unlimited",cash:"3%",details:"Dine-in, takeout, delivery",until:"Ongoing",search:["restaurant","dining","takeout","delivery"]},
+  {category:"Fast Food",icon:`${iconSvg("i49")}`,card:"U.S. Bank Cash+ Visa Signature",cash:"5%",details:"Fast food purchases",until:"Mar 31, 2027",search:["fast food","quick service","drive thru","drive-through"]},
  {category:"Drugstores",icon:`${iconSvg("i10")}`,card:"Chase Freedom Flex & Unlimited",cash:"3%",details:"CVS, Walgreens, etc.",until:"Ongoing",search:["drugstore","cvs","walgreens","pharmacy"]},
- {category:"Department Stores",icon:`${iconSvg("i70")}`,card:"U.S. Bank Cash+ Visa Signature",cash:"5%",details:"Department store purchases",until:"Dec 31, 2026",search:["department store","department stores","bloomingdale's","bloomingdales","kohl's","kohls","off 5th","off fifth","bon-ton","bonton","loehmann's","loehmanns","saks fifth avenue","saks","boston store","boston stores","macy's","macys","sears","dillard's","dillards","nordstrom","soma intimates","soma","jcpenney","j.c. penney","jcp","nordstrom rack","von maur"]},
- {category:"Electronics Stores",icon:`${iconSvg("i24")}`,card:"U.S. Bank Cash+ Visa Signature",cash:"5%",details:"Electronics store purchases",until:"Dec 31, 2026",search:["electronics","electronics store","electronics stores","apple store","apple","firststreet","first street","magnolia","best buy","bestbuy","bestbuy.com","fry's electronics","frys electronics","frys.com","fry's","monoprice","newegg.com","newegg","bose","h.h. gregg","hhgregg","h h gregg","o&m electronics","om electronics","electronic express","huppin's","huppins","video only","computer store"]},
- {category:"Superstores / Clubs",icon:`${iconSvg("i8")}`,card:"Bank of America",cash:"2.625%",details:"Walmart, Target, Sam's Club, etc.",until:"Ongoing",search:["walmart","target","sam's","sams","warehouse","superstore"]},
+ {category:"Department Stores",icon:`${iconSvg("i70")}`,card:"Bank of America Unlimited Cash Rewards",cash:"2.625%",details:"Department store purchases",until:"Ongoing",search:["department store","department stores","bloomingdale's","bloomingdales","kohl's","kohls","off 5th","off fifth","bon-ton","bonton","loehmann's","loehmanns","saks fifth avenue","saks","boston store","boston stores","macy's","macys","sears","dillard's","dillards","nordstrom","soma intimates","soma","jcpenney","j.c. penney","jcp","nordstrom rack","von maur"]},
+ {category:"Electronics Stores",icon:`${iconSvg("i24")}`,card:"Bank of America Unlimited Cash Rewards",cash:"2.625%",details:"Electronics store purchases",until:"Ongoing",search:["electronics","electronics store","electronics stores","apple store","apple","firststreet","first street","magnolia","best buy","bestbuy","bestbuy.com","fry's electronics","frys electronics","frys.com","fry's","monoprice","newegg.com","newegg","bose","h.h. gregg","hhgregg","h h gregg","o&m electronics","om electronics","electronic express","huppin's","huppins","video only","computer store"]},
+ {category:"Home Improvement Stores",icon:`${iconSvg("i25")}`,card:"Discover More",cash:"5%",details:"Home improvement store purchases",until:"Mar 31, 2027",search:["home improvement","hardware","lowe's","lowes","home depot","menards","ace hardware"]},
+  {category:"Superstores / Clubs",icon:`${iconSvg("i8")}`,card:"Bank of America",cash:"2.625%",details:"Walmart, Target, Sam's Club, etc.",until:"Ongoing",search:["walmart","target","sam's","sams","warehouse","superstore"]},
  {category:"Sam's Club",icon:`${iconSvg("i8")}`,card:"Sam's Club World Elite Mastercard",cash:"5% / 3%",details:"5% on in-store purchases and 3% on online purchases with an active Sam's Plus membership.",note:"5% in store / 3% online",until:"Ongoing",search:["sam's club","sams club","samsclub","sam club","sam's","sams"]},
  {category:"Amazon / Whole Foods",icon:`${iconSvg("i8")}`,card:"Amazon Prime Store Card",cash:"5%",details:"Amazon.com and Whole Foods purchases with an active Prime membership.",until:"Ongoing",search:["amazon","whole foods","prime store card"]},
  {category:"Walmart",icon:`${iconSvg("i8")}`,card:"Walmart OnePay Cash Rewards",cash:"5%",details:"Walmart in-store and online purchases with an active Walmart+ membership.",until:"Ongoing",search:["walmart","onepay","walmart plus","walmart+"]},
  {category:"Gas",icon:`${iconSvg("i11")}`,card:"Sam's Club World Elite Mastercard",cash:"5%",details:"Gas stations accepting Mastercard, on the first $6,000 in gas purchases each calendar year.",until:"Ongoing",search:["gas","gas station","fuel"]},
- {category:"Entertainment",icon:`${iconSvg("i12")}`,card:"Discover",cash:"5%",details:"Movies, concerts, events, etc.",until:"Dec 31, 2026",search:["movie","concert","entertainment","event"]},
- {category:"Streaming Services",icon:`${iconSvg("i45")}`,card:"Capital One Savor",cash:"3%",details:"Netflix, YouTube TV, Disney+ / Hulu Bundle, Paramount+, Spotify, HBO Max, etc.",until:"Ongoing",search:["streaming","netflix","youtube tv","disney","hulu","paramount","spotify","hbo"]},
+ {category:"Entertainment",icon:`${iconSvg("i12")}`,card:"Bank of America Unlimited Cash Rewards",cash:"2.625%",details:"Movies, concerts, events, etc.",until:"Ongoing",search:["movie","concert","entertainment","event"]},
+ {category:"Streaming Services",icon:`${iconSvg("i45")}`,card:"Chase Freedom Flex",cash:"5%",details:"Netflix, YouTube TV, Disney+ / Hulu Bundle, Paramount+, Spotify, HBO Max, etc.",until:"Mar 31, 2027",search:["streaming","netflix","youtube tv","disney","hulu","paramount","spotify","hbo"]},
  {category:"Utilities",icon:`${iconSvg("i16")}`,card:"Discover",cash:"5%",details:"Electric, water, internet, phone, etc.",until:"Dec 31, 2026",search:["utility","electric","electricity","water","internet","phone"]},
  {category:"Flights",icon:`${iconSvg("i17")}`,card:"Bank of America",cash:"2.625%",details:"Airlines, air travel purchases",until:"Ongoing",search:["flight","airline","air travel"]},
- {category:"Travel / Hotels",icon:`${iconSvg("i18")}`,card:"Capital One / Chase",cash:"5%",details:"Capital One and Chase Travel portal purchases",until:"Ongoing",search:["hotel","travel","capital one travel","chase travel"]},
+ {category:"Travel / Hotels",icon:`${iconSvg("i18")}`,card:"Capital One / Chase / Chase Freedom Unlimited",cash:"5%",details:"Capital One and Chase Travel portal purchases",until:"Ongoing",search:["hotel","travel","capital one travel","chase travel"]},
  {category:"Public Transportation",icon:`${iconSvg("i69")}`,card:"Bank of America",cash:"2.625%",details:"Bus, rail, ferry, etc.",until:"Ongoing",search:["bus","rail","ferry","transportation"]},
  {category:"Everything Else",icon:"•••",card:"Bank of America",cash:"2.625%",details:"Any purchase not listed above",until:"Ongoing",search:["everything else","other","american","american eagle","american eagle outfitters","aeo"]}
 ];
@@ -218,7 +220,9 @@ function renderCardChips(name){
 }
 function renderRewards(){
   rewardGrid.innerHTML = rewards.map((r,i)=>{
-    const parts = r.card === "Capital One / Chase" ? ["Capital One Savor","Chase Freedom Flex"] :
+    const parts = r.card === "Capital One / Chase / Chase Freedom Unlimited" ? ["Capital One Savor","Chase Freedom Flex","Chase Freedom Unlimited"] :
+      r.card === "Capital One Savor & Chase Freedom Unlimited" ? ["Capital One Savor","Chase Freedom Unlimited"] :
+      r.card === "Discover More & Chase Freedom Flex" ? ["Discover More","Chase Freedom Flex"] :
       r.card === "Chase Freedom Flex & Unlimited" ? ["Chase Freedom Flex","Chase Freedom Unlimited"] :
       r.card === "Discover" ? ["Discover More"] : [r.card];
     const multi = parts.length > 1;
