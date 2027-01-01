@@ -1093,9 +1093,12 @@ table{color:#e7eef8}th{background:#123f78;color:#fff}td{border-bottom-color:#243
   background-image:url("./images/fast-food-reward-header.jpg");
   background-position:center 48%;
 }
+/* Force the Food Delivery & Takeout photo above later generic reward-header rules. */
 #rewards .reward-card.category-food-delivery-takeout .reward-top{
-  background-image:url("./images/food-delivery-reward-header.jpg");
-  background-position:center 48%;
+  background-image:url("./images/food-delivery-reward-header.jpg")!important;
+  background-size:cover!important;
+  background-position:center 48%!important;
+  background-repeat:no-repeat!important;
 }
 #rewards .reward-card.category-home-improvement-stores .reward-top{
   background-image:url("./images/home-improvement-store-interior.jpg");
