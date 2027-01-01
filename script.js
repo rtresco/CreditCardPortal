@@ -9,7 +9,7 @@ function iconSvg(id){
 
 const rewards = [
  {category:"Grocery Stores",icon:`${iconSvg("i68")}`,card:"Discover More & Chase Freedom Flex",cash:"5%",details:"Kroger, HEB, etc. (excludes warehouse and superstores)",until:"Mar 31, 2027",search:["grocery","kroger","heb"]},
- {category:"Restaurants / Dining",icon:`${iconSvg("i49")}`,card:"Capital One Savor & Chase Freedom Unlimited",cash:"3%",details:"Dine-in, takeout, delivery",until:"Ongoing",search:["restaurant","dining","takeout","delivery"]},
+ {category:"Restaurants / Dining",icon:`${iconSvg("i49")}`,card:"Capital One Savor & Chase Freedom Flex & Chase Freedom Unlimited",cash:"3%",details:"Dine-in, takeout, delivery",until:"Ongoing",search:["restaurant","dining","takeout","delivery"]},
   {category:"Fast Food",icon:`${iconSvg("i71")}`,card:"U.S. Bank Cash+ Visa Signature",cash:"5%",details:"Fast food purchases",until:"Mar 31, 2027",search:["fast food","quick service","drive thru","drive-through"]},
  {category:"Drugstores",icon:`${iconSvg("i10")}`,card:"Chase Freedom Flex & Unlimited",cash:"3%",details:"CVS, Walgreens, etc.",until:"Ongoing",search:["drugstore","cvs","walgreens","pharmacy"]},
  {category:"Department Stores",icon:`${iconSvg("i70")}`,card:"Bank of America Unlimited Cash Rewards",cash:"2.625%",details:"Department store purchases",until:"Ongoing",search:["department store","department stores","bloomingdale's","bloomingdales","kohl's","kohls","off 5th","off fifth","bon-ton","bonton","loehmann's","loehmanns","saks fifth avenue","saks","boston store","boston stores","macy's","macys","sears","dillard's","dillards","nordstrom","soma intimates","soma","jcpenney","j.c. penney","jcp","nordstrom rack","von maur"]},
